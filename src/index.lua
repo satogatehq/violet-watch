@@ -1,0 +1,2 @@
+-- violet-watch — minimal Lua helper module
+-- Author: @satogatehq
